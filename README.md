@@ -1,7 +1,7 @@
 # Music Taste Fingerprint 
 
 ## About the Project
-Music Taste Fingerprint is a Machine Learning project that analyzes a user's music preferences and predicts whether a song matches their taste.
+**Music Taste Fingerprint (MTF) is a Machine Learning project that analyzes a user's music preferences, identifies listening patterns, and predicts whether a song matches their taste.**
 
 ## Technologies Used
 - Python
