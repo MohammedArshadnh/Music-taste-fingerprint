@@ -5,7 +5,7 @@ features plus its Like % and Skip % prediction.
 Usage: python export_results.py
 Output: prediction_results.csv (open in Excel) + prints a preview in the terminal
 """
-import pandas as pd
+import pandas as pd 
 import pymysql
 
 DB_PASSWORD = 'root'
